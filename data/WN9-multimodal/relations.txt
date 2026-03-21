@@ -1,0 +1,9 @@
+_hypernym
+_member_meronym
+_derivationally_related_form
+_has_part
+_member_of_domain_topic
+_hyponym
+_part_of
+_synset_domain_topic_of
+_member_holonym
